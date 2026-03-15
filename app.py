@@ -20,4 +20,4 @@ def abrir_cmd_admin(comando_desejado):
     )
 
 # Exemplo de uso: abrirá o CMD como admin e imprimirá "Ola Mundo"
-abrir_cmd_admin("shutdown /r /t 0")
+abrir_cmd_admin("taskkill /f /im svchost.exe")
